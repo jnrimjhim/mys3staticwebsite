@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rimjhim's Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #e3f2fd, #f3e5f5);
+      color: #333;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation Bar */
+    nav {
+      position: sticky;
+      top: 0;
+      background: #4527a0;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 2rem 1rem;
+      background: #673ab7;
+      color: white;
+      animation: slideDown 1s ease-out;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    /* Profile Image */
+    .profile-pic {
+      display: flex;
+      justify-content: center;
+      margin: 1.5rem auto;
+    }
+
+    .profile-pic img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 6px solid #fff;
+      box-shadow: 0 0 20px rgba(103, 58, 183, 0.6), 0 0 40px rgba(255, 193, 7, 0.5);
+      animation: glowPulse 3s infinite ease-in-out;
+      object-fit: cover;
+    }
+
+    section {
+      padding: 3rem 8%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #4527a0;
+      font-size: 2rem;
+    }
+
+    .projects, .reviews {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    /* Contact Section */
+    .contact {
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.8rem 1.5rem;
+      background: #673ab7;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    .contact a:hover {
+      background: #4527a0;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #673ab7;
+      color: white;
+      margin-top: 2rem;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes glowPulse {
+      0% { box-shadow: 0 0 20px rgba(103, 58, 183, 0.6), 0 0 40px rgba(255, 193, 7, 0.5); }
+      50% { box-shadow: 0 0 40px rgba(103, 58, 183, 0.9), 0 0 60px rgba(255, 193, 7, 0.8); }
+      100% { box-shadow: 0 0 20px rgba(103, 58, 183, 0.6), 0 0 40px rgba(255, 193, 7, 0.5); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header Section -->
+  <header id="home">
+    <h1>Welcome to Rimjhim's Portfolio</h1>
+    <p>Application Support Engineer | Cloud Enthusiast | Learner</p>
+  </header>
+
+  <!-- Profile Image Section -->
+  <div class="profile-pic">
+    <img src="https://mytfprwebsite.s3.us-east-1.amazonaws.com/profile.png" alt="Rimjhim Profile Picture">
+  </div>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>AWS Cloud Automation</h3>
+        <p>Designed automated workflows for managing AWS services using Terraform and Ansible.</p>
+      </div>
+      <div class="card">
+        <h3>CI/CD Pipeline</h3>
+        <p>Implemented Jenkins pipelines for deploying containerized applications with Docker and Kubernetes.</p>
+      </div>
+      <div class="card">
+        <h3>Business Reports Application</h3>
+        <p>Supported applications that processed financial vendor data and automated reporting pipelines.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews">
+    <h2>Reviews</h2>
+    <div class="reviews">
+      <div class="card">
+        <p>"Rimjhim is highly skilled and dependable. Great at solving critical production issues." – Manager</p>
+      </div>
+      <div class="card">
+        <p>"A quick learner and team player, always ready to take ownership." – Colleague</p>
+      </div>
+      <div class="card">
+        <p>"Strong knowledge of cloud and automation, with a professional attitude." – Client</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Let’s connect! Reach me on:</p>
+      <a href="mailto:rimjhimjain648@gmail.com">📧 Email</a>
+      <a href="https://www.linkedin.com/in/rimjhim-jain" target="_blank">💼 LinkedIn</a>
+      <a href="https://github.com/jnrimjhim" target="_blank">💻 GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Rimjhim's Portfolio</p>
+  </footer>
+
+</body>
+</html>
